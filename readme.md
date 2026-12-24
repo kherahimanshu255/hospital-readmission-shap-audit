@@ -15,7 +15,7 @@ Leakage-free evaluation and SHAP explanation-stability audit on the UCI Diabetes
 - **Local audit finding:** On the highest-scored test patient (88.4% uncalibrated model score), `discharge_disposition_id_15` (31 training rows) contributed +1.1 log-odds, highlighting rare-category sensitivity.
 
 ## Model & Imbalance Benchmark (Threshold = 0.50)
-Raw export: [results/model_comparison_results.csv](results/model_comparison_results.csv)
+Raw export: [results/model_comparison_results.xls](results/model_comparison_results.xls)
 
 | Model | Imbalance Strategy | Accuracy | ROC-AUC | PR-AUC | Recall | Precision | F1-Score |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -39,7 +39,7 @@ Raw export: [results/model_comparison_results.csv](results/model_comparison_resu
 | LightGBM | 0.649 [0.633, 0.667] | 0.179 [0.163, 0.202] |
 
 ## Cross-Model SHAP Stability
-Raw export: [results/shap_stability_results.csv](results/shap_stability_results.csv)
+Raw export: [results/shap_stability_results.xls](results/shap_stability_results.xls)
 
 | Model Pair | Spearman (one-hot, all) | Top-10 Jaccard (one-hot) | Spearman (original features) | Top-5 Jaccard (original) | Top-10 Jaccard (original) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -48,15 +48,23 @@ Raw export: [results/shap_stability_results.csv](results/shap_stability_results.
 | Logistic Regression vs. Random Forest | 0.8294 | 0.3333 | 0.6863 | 0.4286 | 0.6667 |
 
 ## Visual Outputs
+
+[EDA Class Imbalance & Prior Visits](assets/fig1_eda_imbalance.png)
 ![EDA Class Imbalance & Prior Visits](assets/fig1_eda_imbalance.png)
+
+[ROC and PR Curves](assets/fig2_roc_pr_curves.png)
 ![ROC and PR Curves](assets/fig2_roc_pr_curves.png)
+
+[Global SHAP Summary](assets/fig3_shap_global_summary.png)
 ![Global SHAP Summary](assets/fig3_shap_global_summary.png)
+
+[Individual Patient SHAP Waterfall](assets/fig4_shap_patient_waterfall.png)
 ![Individual Patient SHAP Waterfall](assets/fig4_shap_patient_waterfall.png)
 
 ## Reproduction
 1. Clone the repository and create a virtual environment:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/hospital-readmission-shap-audit.git
+   git clone https://github.com/kherahimanshu255/hospital-readmission-shap-audit.git
    cd hospital-readmission-shap-audit
    python -m venv .venv
    # Windows PowerShell:
@@ -97,6 +105,6 @@ hospital-readmission-shap-audit/
 |-- notebooks/
 |   `-- hospital-readmission-shap-audit.ipynb
 `-- results/
-    |-- model_comparison_results.csv
-    `-- shap_stability_results.csv
+    |-- model_comparison_results.xls
+    `-- shap_stability_results.xls
 ```
