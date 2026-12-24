@@ -1,0 +1,16 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.venv/
+venv/
+
+# Cached raw dataset & local clutter
+results/diabetic_data.xls
+diabetic_data.csv
+submission.csv
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini

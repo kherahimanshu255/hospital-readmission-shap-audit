@@ -1,0 +1,4 @@
+Model Pair,"Spearman (one-hot, all)",Top-10 Jaccard (one-hot),Spearman (original features),Top-5 Jaccard (original),Top-10 Jaccard (original)
+Logistic Regression vs. LightGBM,0.79,0.25,0.8101,0.6667,0.6667
+Random Forest vs. LightGBM,0.8876,0.6667,0.8803,0.4286,1.0
+Logistic Regression vs. Random Forest,0.8294,0.3333,0.6863,0.4286,0.6667

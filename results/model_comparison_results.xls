@@ -1,0 +1,10 @@
+Model,Imbalance Strategy,Accuracy,ROC-AUC,PR-AUC,Recall,Precision,F1-Score
+Logistic Regression,Unweighted (Baseline),0.91,0.6443,0.1704,0.0024,0.2727,0.0047
+LightGBM,Unweighted (Baseline),0.9103,0.6492,0.1825,0.0024,0.5,0.0048
+Logistic Regression,Class Weighted,0.6718,0.6452,0.1686,0.5251,0.1415,0.223
+Decision Tree,Class Weighted,0.6151,0.6277,0.1506,0.5586,0.1267,0.2065
+Random Forest,Class Weighted,0.7104,0.6413,0.1575,0.4733,0.149,0.2267
+XGBoost,Class Weighted,0.6499,0.6497,0.178,0.5562,0.1385,0.2217
+LightGBM,Class Weighted,0.6507,0.6486,0.1774,0.5514,0.1379,0.2207
+Logistic Regression,SMOTE Resampling,0.6453,0.6327,0.163,0.5347,0.1328,0.2128
+LightGBM,SMOTE Resampling,0.9092,0.6189,0.1405,0.0096,0.3,0.0185
